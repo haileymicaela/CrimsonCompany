@@ -374,16 +374,16 @@ The system uses **PostgreSQL** hosted on **Render** in production, and SQLite fo
 
 | Setting | Value |
 | --- | --- |
-| Host | `dpg-dbsl2e6c6qcc739fm1eg-a.singapore-postgres.render.com` |
+| Host | `dpg-dcfp5i56e07s73dj50q0-a.singapore-postgres.render.com` |
 | Port | `5432` |
-| Maintenance Database | `ncr_db_kppg` |
-| Username | `ncr_db_kppg_user` |
-| Password | `olbAS2GUuIhT4z59oSG1tVggMfqioSbx` |
+| Maintenance Database | `ncr_database_igm4` |
+| Username | `ncr_database_igm4_user` |
+| Password | `GmQNQq9yPg1m1v45Q1YAzcDFkGObSqDv` |
 | SSL Mode | `require` |
 
 **Render External Database URL**
 ```bash
-postgresql://ncr_db_kppg_user:olbAS2GUuIhT4z59oSG1tVggMfqioSbx@dpg-dbsl2e6c6qcc739fm1eg-a.singapore-postgres.render.com/ncr_db_kppg
+postgresql://ncr_database_igm4_user:GmQNQq9yPg1m1v45Q1YAzcDFkGObSqDv@dpg-dcfp5i56e07s73dj50q0-a.singapore-postgres.render.com/ncr_database_igm4
 ```
 
 > Connect with pgAdmin, DBeaver, or `psql`. Render requires SSL for external connections.
