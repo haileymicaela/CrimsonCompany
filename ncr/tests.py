@@ -35,7 +35,7 @@ class NcrBase(TestCase):
         data = {
             "project": self.project.pk, "department": self.dept.pk, "package_no": "PKG-1",
             "cause": "workmanship", "subject": "Bad paint", "description": "Peeling",
-            "issued_date": "2026-11-19", "required_date": "2026-11-30",
+            "issued_date": "2026-11-19", "required_date": "2026-12-30",
         }
         data.update(kw)
         return data
